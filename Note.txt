@@ -1,0 +1,6 @@
+Py 3.9.5
+py -m venv venv
+venv\Script\activate
+pip install mediapipe==0.10.9 (harus masuk mode venv)
+pip install opencv-python pyautogui
+run
